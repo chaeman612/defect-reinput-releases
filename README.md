@@ -1,2 +1,16 @@
-# defect-reinput-releases
-Public auto-update release channel for 불량재고 재투입 시스템 Windows installers (no source code)
+# 불량재고 재투입 시스템 — 공개 릴리즈 & 자동 업데이트 채널
+
+윈도우용 **불량재고 재투입 시스템**의 공식 패치 매니페스트(`latest.json`) 및 릴리즈 배포 채널입니다.
+
+## 최신 버전: `v1.0.0` (2026-12-07)
+
+- 주간 생산계획(1~5호기) 업로드·붙여넣기 및 주차별 관리
+- 불량재고 입·출고 11개 컬럼 관리 및 전체 이력 추적
+- 재사용 기준 마스터(불량품목 ↔ 생산품목 ↔ 기준) 및 동일 품명 자동 매칭
+- 재투입 검토 화면 투입 확정(자동 수량 차감) / 취소(재고 복구) 트랜잭션
+- 검토결과·불량재고·마스터·입력양식 엑셀(`.xlsx`) 내보내기 및 인쇄
+- SQLite 로컬 DB 백업/복원 및 SHA-256 무결성 검증 자체 자동 업데이트
+
+### SHA-256 무결성 해시 (`v1.0.0`)
+- Setup 설치형 (`DefectReinputSystem-Setup-1.0.0-x64.exe`): `279deed3175478fc4092ab71edf2ec7f0659d33c51521a8ad09220ef6ac93700`
+- Portable 무설치형 (`DefectReinputSystem-Portable-1.0.0-x64.exe`): `48d2ca4834b91d6d75cf5fa8c1f4a519f92e4fdf775eb99cf9f6b1370e8a2636`
