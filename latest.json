@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "releasedAt": "2026-12-07",
+  "title": "불량재고 재투입 시스템 v1.0.0",
+  "notes": [
+    "주간 생산계획(1~5호기) 업로드·붙여넣기 및 주차별 관리 기능 구현",
+    "불량재고 입/출고 11개 컬럼 관리 및 전체 입·출고 이력 추적 기능 구현",
+    "재사용 기준 마스터(불량품목 ↔ 생산품목 ↔ 기준, 최대 투입비율, 특성 일치, 우선순위) 및 동일 품명 자동 매칭 엔진 구현",
+    "재투입 검토 화면에서 1개 생산품목 대비 다수 불량품목(LOT) 투입 후보 검토 및 투입 확정(자동 수량 차감)/취소(재고 복구) 트랜잭션 구현",
+    "검토결과·불량재고·마스터·입력양식 엑셀(.xlsx) 내보내기 및 인쇄 지원",
+    "SQLite 로컬 DB 백업/복원 및 SHA-256 검증 기반 자체 패치 확인/자동 업데이트 구성"
+  ],
+  "downloadUrl": "https://github.com/chaeman612/defect-reinput-releases/releases/download/v1.0.0/DefectReinputSystem-Setup-1.0.0-x64.exe",
+  "sha256": "279deed3175478fc4092ab71edf2ec7f0659d33c51521a8ad09220ef6ac93700",
+  "sizeBytes": 106869387,
+  "portableDownloadUrl": "https://github.com/chaeman612/defect-reinput-releases/releases/download/v1.0.0/DefectReinputSystem-Portable-1.0.0-x64.exe",
+  "portableSha256": "48d2ca4834b91d6d75cf5fa8c1f4a519f92e4fdf775eb99cf9f6b1370e8a2636",
+  "portableSizeBytes": 92827579
+}
