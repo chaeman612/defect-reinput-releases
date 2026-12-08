@@ -1,19 +1,19 @@
 {
-  "version": "1.0.0",
-  "releasedAt": "2026-12-07",
-  "title": "불량재고 재투입 시스템 v1.0.0",
+  "version": "1.1.0",
+  "releasedAt": "2026-12-08",
+  "title": "불량재고 재투입 시스템 v1.1.0",
   "notes": [
-    "주간 생산계획(1~5호기) 업로드·붙여넣기 및 주차별 관리 기능 구현",
-    "불량재고 입/출고 11개 컬럼 관리 및 전체 입·출고 이력 추적 기능 구현",
-    "재사용 기준 마스터(불량품목 ↔ 생산품목 ↔ 기준, 최대 투입비율, 특성 일치, 우선순위) 및 동일 품명 자동 매칭 엔진 구현",
-    "재투입 검토 화면에서 1개 생산품목 대비 다수 불량품목(LOT) 투입 후보 검토 및 투입 확정(자동 수량 차감)/취소(재고 복구) 트랜잭션 구현",
-    "검토결과·불량재고·마스터·입력양식 엑셀(.xlsx) 내보내기 및 인쇄 지원",
-    "SQLite 로컬 DB 백업/복원 및 SHA-256 검증 기반 자체 패치 확인/자동 업데이트 구성"
+    "**주간 생산계획 관리**: 표 직접 인라인 수정 및 행 사이 `+` 즉시 행 삽입 지원",
+    "**재사용 기준 마스터**: 2단 병합 헤더(`불량품목 [품명/특성]` · `생산품목 [품명/특성]` · `비고`), 특성 매칭 강화, 인라인 수정·행 삽입 및 2단 헤더 엑셀 업로드/내보내기 지원",
+    "**불량재고 입·출고 관리 (리스트)**: 11개 컬럼 전체 인라인 수정, 행 삽입(`+`), 수량 직접 수정 시 입·출고 이력 자동 기록, 컬럼 최소 폭 보정",
+    "**불량재고 입·출고 관리 (입/출고 이력)**: 최상단 상시 빈칸 빠른 입고 등록 행 추가, 이력 직접 인라인 수정·행 삽입·삭제 및 재고·잔량 자동 재계산",
+    "**불량재고 재투입 검토**: 일자·라인(호기)·품목 필터링 강화 및 통합 엑셀표 형식(2단 헤더) 전환",
+    "기존 v1.0 DB 무손실 스키마 자동 마이그레이션 및 Windows 로컬 `npm run dev` 호환성 개선"
   ],
-  "downloadUrl": "https://github.com/chaeman612/defect-reinput-releases/releases/download/v1.0.0/DefectReinputSystem-Setup-1.0.0-x64.exe",
-  "sha256": "279deed3175478fc4092ab71edf2ec7f0659d33c51521a8ad09220ef6ac93700",
-  "sizeBytes": 106869387,
-  "portableDownloadUrl": "https://github.com/chaeman612/defect-reinput-releases/releases/download/v1.0.0/DefectReinputSystem-Portable-1.0.0-x64.exe",
-  "portableSha256": "48d2ca4834b91d6d75cf5fa8c1f4a519f92e4fdf775eb99cf9f6b1370e8a2636",
-  "portableSizeBytes": 92827579
+  "downloadUrl": "https://github.com/chaeman612/defect-reinput-releases/releases/download/v1.1.0/DefectReinputSystem-Setup-1.1.0-x64.exe",
+  "sha256": "423049275a9e55b530fca2f028234f76b4d4253315c32033d751b1021cec4ca8",
+  "sizeBytes": 106875327,
+  "portableDownloadUrl": "https://github.com/chaeman612/defect-reinput-releases/releases/download/v1.1.0/DefectReinputSystem-Portable-1.1.0-x64.exe",
+  "portableSha256": "e16b3b73d79332bfc7b8e9971b4d05534a694a8363b87e33607d680968a83411",
+  "portableSizeBytes": 92838414
 }
